@@ -4,6 +4,7 @@
   daily/meal windows, immutable mass limits, compatibility and deferred changes.
 - [Agent-authored task admission](agent-authored-tasks.md): structured evidence, legal witnesses
   and exact-hash independent semantic review.
+- [Scorer red team](redteam-v1.1.md): scripted exploits and guard ablations on the s10 scorer.
 - [Glossary](glossary.md): public terminology.
 - [Splits](../data/splits/README.md): exam identity and reduction limits.
 - [Reports](../reports/README.md): trace provenance and historical comparison boundaries.

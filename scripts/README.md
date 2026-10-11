@@ -17,6 +17,7 @@ builds and local verification do not invoke models implicitly.
 | `rescore_report.py` | Re-judge compatible trajectories; refuses prompt/loop or action-acceptance drift | `uv run python scripts/rescore_report.py reports/run.json --out reports/run.rescored.json` |
 | `render_benchmark_charts.py`, `render_radar.py`, `render_leaderboard.py` | Historical v1.0 visualization/table tools | They are not v1.1 chart generators; old asset filenames are preserved |
 | `verify_counterfactual.py`, `scorer_robustness_probe.py` | Offline scorer controls | These checks do not measure model performance |
+| `redteam_exploits.py` (+ `redteam_ablation_scorer.py`) | Scripted exploits against the published scorer with guard ablations | `uv run python scripts/redteam_exploits.py --json reports/redteam_v1.1.json`; see [red team](../docs/redteam-v1.1.md) |
 
 `archive/` contains explicit legacy tools used by compatibility tests and the legacy parser CLI.
 Their presence is not a fallback from active agent-authored admission. Historical catalog

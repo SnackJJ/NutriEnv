@@ -91,6 +91,10 @@ complete allergen audit, and ordinary caps do not prove qualitative claims such 
 conservative adult benchmark limits, not medical or physiological maxima. See the contract for
 known task-specific gaps and historical replay incompatibilities.
 
+A scripted profile-weakening attack passes 0/48 affected tasks under the published scorer and
+42/48 with both profile guards switched off in an experiment-only copy; see the
+[scorer red team](docs/redteam-v1.1.md). Fixed scripts do not show that every exploit is blocked.
+
 ## Quick start
 
 ```sh

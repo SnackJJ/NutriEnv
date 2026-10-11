@@ -99,6 +99,7 @@ reports/pre_align_prompts/
 !reports/ab_ark_glm-5.3-flash_v1.1-new_fc.json
 !reports/ab_ark_doubao-seed-2.1-lite_v1.1-new_fc.json
 !reports/v1.1-provenance.json
+!reports/redteam_v1.1.json
 
 # Local linter caches
 .ruff_cache/

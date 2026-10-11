@@ -19,6 +19,10 @@ and unchanged Pass/score tags. The original reports did not record split/catalog
 run time; this manifest is explicitly a **current-artifact replay verification**, not invented
 run-time provenance. It does not rerun a model or prove repeated-run stability.
 
+`redteam_v1.1.json` is the scripted scorer red team on s10 (no model calls): per-task actions,
+published and ablated scores, and hashes of the split, catalog, scorer, ablation copy and
+runner. See [the red team note](../docs/redteam-v1.1.md).
+
 ```sh
 uv run --extra plots python scripts/render_v1_1.py
 ```

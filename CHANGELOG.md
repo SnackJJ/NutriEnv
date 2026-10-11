@@ -2,6 +2,13 @@
 
 All notable changes to the NutriEnv project are documented in this file.
 
+## [Unreleased]
+
+- Added an offline scorer red team for s10 (`scripts/redteam_exploits.py`,
+  `docs/redteam-v1.1.md`, `reports/redteam_v1.1.json`): profile weakening passes 0/48 affected
+  tasks under the published scorer and 42/48 with both profile guards off in an experiment-only
+  copy. No scorer, split, catalog or prompt change; existing results remain comparable.
+
 ## [v1.1.0] - 2026-10-05
 
 - Published `nutrienv-v1.1-mass-envelopes-20261005` and all three reductions with reviewed
